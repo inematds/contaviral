@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "35k3KffUcCA",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Imóvel de R$ 1 milhão: por que calcular tributos sobre R$ 250 mil?",
+   "data": "2026-12-16",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "K2qoWMjseGg",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -87,16 +97,6 @@
    "formato": "9:16",
    "idioma": "pt",
    "titulo": "R$ 3,6 milhões no campo: quem entra primeiro no cadastro rural?",
-   "data": "2026-12-05",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "V75QJWSc1dc",
-   "tipo": "exemplo",
-   "formato": "16:9",
-   "idioma": "pt",
-   "titulo": "A semana explicada: MEI, Simples e o CNPJ rural de R$ 3,6 milhões",
    "data": "2026-12-05",
    "canal": "",
    "fonte": "auto"
