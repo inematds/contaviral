@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "4CXCaKWQWuU",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Perdão de 100% no MEI? Veja quais dívidas entram",
+   "data": "2026-12-18",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "cCpUpUSH5Og",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -87,16 +97,6 @@
    "formato": "16:9",
    "idioma": "pt",
    "titulo": "R$ 97.200 no MEI e a virada dos impostos | A semana explicada",
-   "data": "2026-12-06",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "64W5AZCAvrk",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "MEI até R$ 97.200? Entenda a transição e o radar da semana",
    "data": "2026-12-06",
    "canal": "",
    "fonte": "auto"
