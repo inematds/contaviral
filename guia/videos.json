@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "FqF7A8YVU3o",
+   "tipo": "exemplo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Reforma adiada para 1º de março: a semana contábil explicada",
+   "data": "2026-12-27",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "9pd67Oe_dxk",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "ICMS pode subir R$ 565? Veja a simulação e o prazo do 13º",
    "data": "2026-12-10",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "hZAS-OgAF6k",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "R$ 100 mil a mais no cálculo judicial: quem achou o erro?",
-   "data": "2026-12-09",
    "canal": "",
    "fonte": "auto"
   }
