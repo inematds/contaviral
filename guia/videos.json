@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "9pd67Oe_dxk",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Reforma Tributária adiada para março: o que muda para MEI e empresas",
+   "data": "2026-12-27",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "DmkOA0VffZE",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "R$ 100 mil a mais no cálculo judicial: quem achou o erro?",
    "data": "2026-12-09",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "11Q1z62wPGY",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "R$ 8.160 a mais no trimestre? Veja a conta do lucro presumido",
-   "data": "2026-12-08",
    "canal": "",
    "fonte": "auto"
   }
