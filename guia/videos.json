@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "UF-uqLmSkfM",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "MEI 2027: boleto vai a R$ 88,15 e a reforma fica para março",
+   "data": "2026-12-29",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "FqF7A8YVU3o",
    "tipo": "exemplo",
    "formato": "16:9",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "CBS de 10,5% aprovada no Senado. O que muda para sua empresa?",
    "data": "2026-12-12",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "Cn8WzwfVGGo",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "ICMS pode subir R$ 565? Veja a simulação e o prazo do 13º",
-   "data": "2026-12-10",
    "canal": "",
    "fonte": "auto"
   }
