@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "siMwsmx-o7Q",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Simples: fim do regime de caixa pode pesar no imposto de dezembro",
+   "data": "2027-01-01",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "UF-uqLmSkfM",
    "tipo": "exemplo",
    "formato": "9:16",
@@ -88,16 +98,6 @@
    "idioma": "pt",
    "titulo": "Notas do Simples mudam dia 14? O radar contábil da semana",
    "data": "2026-12-14",
-   "canal": "",
-   "fonte": "auto"
-  },
-  {
-   "id": "0ezg7wIYiNE",
-   "tipo": "exemplo",
-   "formato": "9:16",
-   "idioma": "pt",
-   "titulo": "CBS de 10,5% aprovada no Senado. O que muda para sua empresa?",
-   "data": "2026-12-12",
    "canal": "",
    "fonte": "auto"
   }
